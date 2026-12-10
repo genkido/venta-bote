@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Se vende bote de paseo de cedro</title>
+<meta name="description" content="Bote de paseo de cedro, 7,2 m de eslora, 2 pares de remos, titular con matrícula al día. US$ 4.000.">
+<meta property="og:title" content="Se vende bote de paseo de cedro — US$ 4.000">
+<meta property="og:description" content="7,2 m de eslora, 2 pares de remos incluidos, titular con matrícula al día.">
+<meta property="og:image" content="https://genkido.github.io/venta-bote/img/bote1.jpg">
+<meta property="og:url" content="https://genkido.github.io/venta-bote/">
+<meta property="og:type" content="website">
 <style>
   body { margin: 0; font-family: Georgia, serif; color: #2b1d12; background: #f7f1e8; line-height: 1.6; }
   main { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
@@ -13,11 +19,18 @@
   .fotos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 28px 0; }
   .fotos img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; display: block; }
   .fotos img:first-child { grid-column: 1 / -1; }
+  .acciones { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 24px; }
+  .acciones.fin { margin: 24px 0 0; }
+  .btn { display: inline-block; padding: 12px 20px; border-radius: 999px; border: 2px solid #7a3a12; color: #7a3a12; background: none; text-decoration: none; font: 600 1rem system-ui, sans-serif; cursor: pointer; }
   .wa { display: inline-block; background: #25d366; color: #fff; padding: 14px 24px; border-radius: 999px; text-decoration: none; font-family: system-ui, sans-serif; font-weight: 600; }
 </style>
 </head>
 <body>
 <main>
+  <div class="acciones">
+    <a class="wa" href="https://wa.me/5491144066846?text=Hola%2C%20consulto%20por%20el%20bote%20de%20cedro">Escribir por WhatsApp</a>
+    <button class="btn compartir" type="button">Compartir</button>
+  </div>
   <h1>Se vende</h1>
   <p>Bote de paseo de cedro recortado para motor fuera de borda.</p>
   <ul>
@@ -34,7 +47,18 @@
   </div>
 
   <p>Consultas por WhatsApp: <a href="https://wa.me/5491144066846?text=Hola%2C%20consulto%20por%20el%20bote%20de%20cedro">+54 9 11 4406-6846</a></p>
-  <a class="wa" href="https://wa.me/5491144066846?text=Hola%2C%20consulto%20por%20el%20bote%20de%20cedro">Escribir por WhatsApp</a>
+  <div class="acciones fin">
+    <button class="btn compartir" type="button">Compartir esta página</button>
+  </div>
 </main>
+<script>
+  // ponytail: menú nativo de compartir; si el navegador no lo tiene, copia el link
+  document.querySelectorAll('.compartir').forEach(b => b.onclick = async () => {
+    const url = 'https://genkido.github.io/venta-bote/';
+    if (navigator.share) return navigator.share({ title: document.title, url }).catch(() => {});
+    await navigator.clipboard.writeText(url);
+    const t = b.textContent; b.textContent = 'Link copiado'; setTimeout(() => b.textContent = t, 2000);
+  });
+</script>
 </body>
 </html>
