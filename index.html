@@ -7,8 +7,8 @@
 <meta name="description" content="Bote de paseo de cedro, 7,2 m de eslora, 2 pares de remos, titular con matrícula al día. US$ 4.000.">
 <meta property="og:title" content="Se vende bote de paseo de cedro — US$ 4.000">
 <meta property="og:description" content="7,2 m de eslora, 2 pares de remos incluidos, titular con matrícula al día.">
-<meta property="og:image" content="https://genkido.github.io/venta-bote/img/bote1.jpg">
-<meta property="og:url" content="https://genkido.github.io/venta-bote/">
+<meta property="og:image" content="https://bote-cedro.pages.dev/img/bote1.jpg">
+<meta property="og:url" content="https://bote-cedro.pages.dev/">
 <meta property="og:type" content="website">
 <style>
   body { margin: 0; font-family: Georgia, serif; color: #2b1d12; background: #f7f1e8; line-height: 1.6; }
@@ -54,7 +54,7 @@
 <script>
   // ponytail: menú nativo de compartir; si el navegador no lo tiene, copia el link
   document.querySelectorAll('.compartir').forEach(b => b.onclick = async () => {
-    const url = 'https://genkido.github.io/venta-bote/';
+    const url = 'https://bote-cedro.pages.dev/';
     if (navigator.share) return navigator.share({ title: document.title, url }).catch(() => {});
     await navigator.clipboard.writeText(url);
     const t = b.textContent; b.textContent = 'Link copiado'; setTimeout(() => b.textContent = t, 2000);
